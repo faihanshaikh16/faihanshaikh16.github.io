@@ -9,7 +9,8 @@ Because this repo has the domain, every other repo with GitHub Pages switched on
 - `guides/`: guides for brand owners in each country
 - `privacy/`: what the contact form collects
 - `sitemap.xml`, `robots.txt`, `llms.txt`: for search engines and AI search
-- `dubai/`, `portfolio/`, `reachout/`, `myself/`: short addresses that forward to the right page
+- `portfolio/`: my work; `free-store-audit/`: what the free audit covers
+- `dubai/`, `reachout/`, `myself/`: short addresses that forward to the right page
 - `404.html`: shown for a wrong address; also fixes capital letters
 
 The pages are generated from a private source folder; edit the source, not these files.
