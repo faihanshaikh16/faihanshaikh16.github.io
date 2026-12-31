@@ -1,7 +1,7 @@
 # faihan.in
 
 The website of Faihan Shaikh, e-commerce specialist (Pune, India), for brands in India, the UAE and the USA.
-Because this repo has the domain, every other repo with GitHub Pages switched on opens at `faihan.in/<repo-name>/`.
+Because this repo has the domain, every other repo with GitHub Pages switched on opens at `https://faihan.in`.
 
 - `index.html`: the front page
 - `india/`, `uae/`, `usa/`: country pages (linked with hreflang)
